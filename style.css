@@ -754,10 +754,20 @@ h1, h2, h3, h4 {
     .sz-project-card--split { --sz-split-media: 22rem; }
 }
 
-/* Media block with stacked images (Quote Bot) */
+/* Full-bleed media block (Quote Bot profile) */
 .sz-card-media { display: flex; flex-direction: column; margin: calc(var(--sz-card-pad) * -1) calc(var(--sz-card-pad) * -1) 1.25rem; }
 .sz-card-media img { display: block; width: 100%; height: auto; }
-.sz-card-media img + img { border-top: 1px solid var(--sz-border); }
+
+/* Example chat message (Quote Bot), framed so it reads apart from the profile */
+.sz-chat-shot { margin: 1rem 0; }
+.sz-chat-shot img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border: 1px solid var(--sz-border-soft);
+    border-radius: 6px;
+}
 
 /* Card image (Custom Shell) */
 .sz-card-img {
